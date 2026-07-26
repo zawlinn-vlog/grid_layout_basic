@@ -1,0 +1,115 @@
+:root {
+  --secondary_color: #fac202;
+  --txt_color: #efefef;
+  --primary_gradient: linear-gradient(-45deg, #6e43cd, #ef3764);
+}
+
+body {
+  background-image: var(--primary_gradient);
+  /* color: var(--txt_color); */
+  font-family: sans-serif;
+  /* padding: 30px 0; */
+  min-height: 100vh;
+}
+
+.container {
+  /* width: 1200px; */
+  /* margin: 0 auto; */
+  min-height: 100vh;
+}
+
+.grid {
+  background-color: var(--secondary_color);
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  border: 1px solid #222;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* USING GRID */
+
+.container {
+  display: grid;
+  /* grid-template-columns: repeat(3, minmax(50px, 200px)) 500px;
+  grid-template-rows: 100px 100px 100px;
+  gap: 10px; */
+
+  /* grid-template-columns: 100px 200px;
+  grid-auto-flow: column;
+  grid-auto-columns: 200px; */
+
+  /* grid-template-columns: 100px 250px 150px 300px; */
+  /* grid-template-columns: repeat(auto-fill, 200px); */
+  grid-template-columns: repeat(var(--cols, 4), 200px);
+  /*  if var is nothing 4 is work   */
+  grid-template-rows: repeat(5, 100px);
+
+  gap: 10px;
+  grid-auto-flow: row dense;
+
+  /* justify-items: center;
+  align-items: center; */
+  /* place-items: end start; */
+
+  /* justify-content: center;
+  align-content: center; */
+
+  place-content: center center; /* align justify */
+
+  /* 
+    # Justify Content / Align Content
+  
+    justify-content: start, end, center, stretch, space-between, space-around, space-evenly;
+
+    align-content: start, end, center, stretch, space-between, space-around, space-evenly;
+
+    place-content: align justify;
+
+
+    # Justify Items / Align Items
+
+    justify-items: stretch, start, end, center;
+
+    align-items: stretch, start, end, center, baseline, normal;
+
+    place-items: align justify;
+
+
+  */
+}
+
+.grid-item-2 {
+  grid-column: 2 / span 2; /* Shorthand of grid-column-start and grid-column-end */
+  grid-row: span 2;
+}
+
+.grid-item-4 {
+  grid-row: span 2;
+}
+
+.grid-item-6 {
+  background-color: crimson;
+  color: #efefef;
+  grid-column: span 3;
+}
+
+.grid-item-10 {
+  grid-area: 3 / 3 / -1 / 5;
+}
+
+.grid-item-14 {
+  grid-column: span 2;
+}
+
+.grid-item-20 {
+  --span: 1;
+  grid-row: span var(--span);
+}
+
+.grid-item-26 {
+  grid-row: span 2;
+}
