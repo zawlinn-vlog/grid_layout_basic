@@ -10,8 +10,6 @@
   --primary_gradient: linear-gradient(to left, #6e43cd, #ef3764);
   --txt_color: #444;
   --body_txt: #222;
-
-  font-size: 62.5%;
 }
 
 /* UNIVERSAL SELECTOR */
@@ -20,6 +18,10 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
 }
 
 /* INHERIT SELECTOR */
